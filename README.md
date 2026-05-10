@@ -40,22 +40,22 @@ motor_ingesta/ \
 ├── core/                 # Lógica principal del motor (Clases) \
 │   ├── __init__.py       # Convierte la carpeta en un paquete \
 │   ├── generators.py     # Clase FarmIAGenerator y proveedores \
-│   ├── lakehouse.py      # Clase LakehouseManager
-│   ├── explorer.py       # Clase DataExplorer
-│   └── kafka_manager.py  # Clase KafkaManager
-├── config/               # Configuraciones y constantes
-│   ├── __init__.py
-│   ├── settings.py       # KAFKA_SOURCE_CONFIG y rutas base
-│   └── credentials.py    # Sesión de Spark y accesos
-├── utils/                # Herramientas transversales
-│   ├── __init__.py
-│   └── logger.py         # Configuración del logging
-├── resources/            # Archivos no Python (esquemas JSON, SQL, etc.)
-├── main.py               # Orquestador / Punto de entrada único
-└── requirements.txt      # Librerías necesarias (pyspark, faker, etc.)
+│   ├── lakehouse.py      # Clase LakehouseManager \
+│   ├── explorer.py       # Clase DataExplorer \
+│   └── kafka_manager.py  # Clase KafkaManager \
+├── config/               # Configuraciones y constantes \
+│   ├── __init__.py \
+│   ├── settings.py       # KAFKA_SOURCE_CONFIG y rutas base \
+│   └── credentials.py    # Sesión de Spark y accesos \
+├── utils/                # Herramientas transversales \
+│   ├── __init__.py \
+│   └── logger.py         # Configuración del logging \
+├── resources/            # Archivos no Python (esquemas JSON, SQL, etc.) \
+├── main.py               # Orquestador / Punto de entrada único \
+├── __init__.py \
 
 
-- **motor_ingesta**: contiene los módulos principales del motor (configuración, credentials y utils).
+- **motor_ingesta**: contiene el código de motor ingesta detallado anteriormente.
 - **dist**: almacena el paquete distribuido (`.whl`) para la instalación de la librería en el clúster.
 - **notebooks**: scripts de Databricks para las pruebas de ingesta Batch (`test_batch_ingestion_2.ipynb`) y Streaming (`test_streaming_ingestion.ipynb`).
 

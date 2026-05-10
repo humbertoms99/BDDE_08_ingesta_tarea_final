@@ -73,7 +73,7 @@ Antes de iniciar, el motor se distribuye como una librería de Python (```.whl``
 
 ### 2.2 Inicialización y Configuración de Rutas
 
-El motor utiliza un módulo centralizado de configuración para evitar el uso de rutas estáticas (hardcoding). Se inicializa la sesión de Spark y se recuperan las rutas base del Data Lake.
+El motor utiliza un módulo centralizado de configuración para evitar el uso de rutas estáticas. Se inicializa la sesión de Spark y se recuperan las rutas base del Data Lake.
 
 ```python
 from motor_ingesta.config.config import get_paths, SOURCE_CONFIG
@@ -235,5 +235,5 @@ for topic_name, items in KAFKA_SOURCE_CONFIG.items():
 ![til](./assets/bronze_eventos_app.jpg)
 
 ---
-**Autor:** Humberto Marijuan Santamaria
+**Autor:** Humberto Marijuan Santamaría
 *Proyecto desarrollado para el Módulo de Ingesta de Datos.*
